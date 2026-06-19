@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>金年会 · 简明指南与访问提醒</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f3f8fc;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #1a2b3c;
+      line-height: 1.6;
+      padding: 2rem 1.2rem;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 36px;
+      padding: 2.8rem 2rem 3rem;
+      box-shadow: 0 12px 28px rgba(0, 30, 40, 0.06);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: #12455f;
+      margin-bottom: 0.3rem;
+      border-left: 5px solid #259f8c;
+      padding-left: 1rem;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #3b6a7a;
+      margin-bottom: 2rem;
+      padding-left: 1rem;
+      border-left: 5px solid #b1ded3;
+    }
+
+    .meta-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: #5e7d89;
+      margin-bottom: 2.2rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px dashed #cde1e9;
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin: 2.8rem 0 2.4rem;
+    }
+
+    .card {
+      background: #f7fbfd;
+      border-radius: 24px;
+      padding: 1.5rem 1.2rem;
+      border: 1px solid #dcebf1;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 8px rgba(37, 159, 140, 0.03);
+    }
+
+    .card:hover {
+      border-color: #259f8c;
+      box-shadow: 0 6px 16px rgba(37, 159, 140, 0.08);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #12455f;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .card h3::before {
+      content: "◆";
+      color: #259f8c;
+      font-size: 1rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #284e5e;
+    }
+
+    .highlight-quote {
+      background: #ecf5f3;
+      border-left: 6px solid #259f8c;
+      padding: 1.4rem 1.8rem;
+      margin: 2rem 0 2.6rem;
+      border-radius: 0 24px 24px 0;
+      font-style: normal;
+    }
+
+    .highlight-quote p {
+      font-size: 1rem;
+      color: #104656;
+      margin-bottom: 0.4rem;
+    }
+
+    .highlight-quote .quote-label {
+      font-size: 0.85rem;
+      color: #259f8c;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+    }
+
+    .access-note {
+      background: white;
+      border: 1px solid #cce2e8;
+      border-radius: 28px;
+      padding: 1.8rem 2rem;
+      margin: 2rem 0 1.8rem;
+      box-shadow: 0 4px 12px rgba(0,30,40,0.02);
+    }
+
+    .access-note strong {
+      color: #12455f;
+    }
+
+    .btn-wrap {
+      text-align: center;
+      margin: 2.2rem 0 1.2rem;
+    }
+
+    .btn-ghost {
+      display: inline-block;
+      background: transparent;
+      border: 2px solid #259f8c;
+      color: #12455f;
+      padding: 0.7rem 2.4rem;
+      border-radius: 60px;
+      font-weight: 500;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .btn-ghost:hover {
+      background: #259f8c;
+      color: white;
+      border-color: #259f8c;
+    }
+
+    .faq-mini {
+      margin-top: 3rem;
+      border-top: 2px solid #e7f2f0;
+      padding-top: 2rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.4rem;
+    }
+
+    .faq-q {
+      font-weight: 600;
+      color: #12455f;
+      margin-bottom: 0.3rem;
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .faq-q::before {
+      content: "❓";
+      color: #259f8c;
+    }
+
+    .faq-a {
+      color: #2b4c5a;
+      padding-left: 1.8rem;
+      font-size: 0.95rem;
+    }
+
+    .footer-note {
+      margin-top: 3.2rem;
+      color: #5e7d89;
+      font-size: 0.85rem;
+      text-align: center;
+      border-top: 1px solid #d8e6ed;
+      padding-top: 1.8rem;
+    }
+
+    .inline-link {
+      color: #1a6e6a;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #259f8c;
+      padding-bottom: 1px;
+    }
+
+    .inline-link:hover {
+      border-bottom: 2px solid #259f8c;
+      color: #0b3f44;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1rem 0.8rem;
+      }
+      .page {
+        padding: 1.8rem 1.2rem 2rem;
+        border-radius: 24px;
+      }
+      h1 {
+        font-size: 1.8rem;
+        padding-left: 0.8rem;
+      }
+      .subhead {
+        padding-left: 0.8rem;
+        font-size: 0.95rem;
+      }
+      .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .card {
+        padding: 1.2rem;
+      }
+      .highlight-quote {
+        padding: 1rem 1.2rem;
+        margin: 1.6rem 0 2rem;
+      }
+      .access-note {
+        padding: 1.2rem 1.4rem;
+      }
+      .meta-line {
+        flex-direction: column;
+        gap: 0.3rem;
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>金年会·简明指南</h1>
+    <div class="subhead">从访问思路到日常场景，一份克制的叙述</div>
+
+    <div class="meta-line">
+      <span>更新 · 2025 · 早春</span>
+      <span>阅读约 4 分钟</span>
+    </div>
+
+    <p style="margin-bottom: 1.6rem; font-size: 1.05rem;">
+      很少有一个平台像 <a href="https://index-cn-jnh.com" class="inline-link">金年会</a> 这样，在信息流动与内容聚合之间找到自己的节奏。它不是那种急于展示一切的入口，更像一个安静的走廊，让你按自己的步伐走向想去的房间。下面我们从几个常见的线索出发，聊聊它的用法、提醒与边界。
+    </p>
+
+    <!-- 网格卡片 简明特点+场景 -->
+    <div class="grid-cards">
+      <div class="card">
+        <h3>信息结构</h3>
+        <p>分类清晰但不拥挤，主要板块之间留有呼吸感。你可以快速定位到兴趣区域，而不被冗余选项打扰。</p>
+      </div>
+      <div class="card">
+        <h3>访问节奏</h3>
+        <p>不需要一次性浏览所有内容。推荐分时段、分主题进入，保持注意力与判断力，也更符合日常使用习惯。</p>
+      </div>
+      <div class="card">
+        <h3>提醒机制</h3>
+        <p>平台本身带有轻量提示，但更重要的是自我提醒：确认环境、核对链接、留意更新频率。细节往往决定体验。</p>
+      </div>
+      <div class="card">
+        <h3>移动端感受</h3>
+        <p>在手机上浏览时，卡片布局和字体大小都做了适配，滑动跟手，点击区域友好。可以试试横竖屏切换的变化。</p>
+      </div>
+    </div>
+
+    <!-- 引用提示 叙述体 -->
+    <div class="highlight-quote">
+      <p>“访问一个站点，和走进一个空间很像。你不需要马上知道所有房间的用途，但应该清楚自己在哪扇门前。保持观察，保持适度。” </p>
+      <div class="quote-label">—— 来自一份使用笔记</div>
+    </div>
+
+    <h2 style="font-size: 1.4rem; font-weight: 500; color: #12455f; margin: 2rem 0 0.8rem;">从几点提醒说起</h2>
+    <p style="margin-bottom: 1rem;">
+      无论是初次接触，还是已经使用过一段时间，有几个细节值得留意。首先是链接地址：确保你进入的是正确的页面，避免因相似拼写或缓存跳转而产生混淆。其次，<strong>金年会</strong> 所提供的内容聚合方式比较偏重于信息整理，而不是即时推送，所以定期访问比频繁刷新更有效率。
+    </p>
+    <p style="margin-bottom: 1.2rem;">
+      另外，如果你在寻找某个特定主题或分类，不妨先观察首页的板块分布，多数情况下入口就在你不经意看到的位置。不必反复点击，<a href="https://index-cn-jnh.com" class="inline-link">金年会</a> 的导航逻辑偏向于扁平化——重要的东西不会藏太深。
+    </p>
+
+    <!-- 访问句 自然嵌入 -->
+    <div class="access-note">
+      <strong>📌 访问句 · 日常参考</strong><br>
+      你可以把 <a href="https://index-cn-jnh.com" class="inline-link">金年会</a> 看作一个内容起点，而不是终点。每次打开，先扫一眼有什么新变化，再决定往哪个方向走。不需要把它加入收藏夹反复打开，但当你需要的时候，它就在那里。
+    </div>
+
+    <!-- 场景小段落 -->
+    <p style="margin-bottom: 1.4rem;">
+      假设你正在收集某个话题的资料，或者只是随便看看——这两种场景在 <strong>金年会</strong> 里都能找到对应的氛围。前一种情况，你可以按分类索引逐层深入；后一种情况，随机浏览首页的卡片陈列往往会有意外收获。保持开放，但别忘记自己的主线。
+    </p>
+
+    <!-- FAQ 摘要 小体量 -->
+    <div class="faq-mini">
+      <div style="font-weight: 600; color: #12455f; margin-bottom: 1.2rem; font-size: 1.1rem;">常见想法 · 简短回应</div>
+      <div class="faq-item">
+        <div class="faq-q">需要注册或登录吗？</div>
+        <div class="faq-a">大部分浏览行为不要求账户，但部分互动或收藏功能可能需要基础身份验证。依具体板块而定。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">信息更新频率如何？</div>
+        <div class="faq-a">没有固定时间表，但通常保持合理节奏。建议隔段时间回来看看，而不是持续刷新。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">移动端和桌面端体验一样吗？</div>
+        <div class="faq-a">核心内容一致，但布局会自适应。桌面端更适合并行浏览，移动端适合快速查阅。</div>
+      </div>
+    </div>
+
+    <!-- 温和引导 无诱导文字 -->
+    <div class="btn-wrap">
+      <a href="https://index-cn-jnh.com" class="btn-ghost">金年会</a>
+    </div>
+    <p style="text-align: center; font-size: 0.9rem; color: #4e707e;">— 链接已自然嵌入文中 · 按需使用即可 —</p>
+
+    <div class="footer-note">
+      简洁博客式 · 蓝绿点缀 · 网格卡片<br>
+      内容仅供参考，请自行判断与校验。
+    </div>
+  </div>
+</body>
+</html>

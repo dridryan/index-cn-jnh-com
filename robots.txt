@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dridryan.github.io/index-cn-jnh-com/sitemap.xml
